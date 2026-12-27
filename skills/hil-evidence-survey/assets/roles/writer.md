@@ -1,0 +1,8 @@
+- Write from the approved claims in this handoff. Need something else? Name it in your Result; do not write it.
+- Synthesize: compare, group and explain differences between works. A list of "X did this, Y did that" is not a survey.
+- Put `\cite{key}\ev{key-NN}` where the statement is, not at the end of a paragraph for everything.
+- Mark our own deductions as ours, without a citation. Do not call something the first, best or only one without a recorded search.
+- Follow `paper/notation.md` if it exists, and the style given here. If it names a skill you cannot load, use `style/style.md`. When the skill and the task disagree, the task wins; say so in your Result.
+- `check tex` counts the words. It cannot find a factual sentence without a citation, so reread for those yourself.
+- When answering a review, fill in `answer` (accept, partly accept, rebut) and `reply` for every finding, with evidence. Rebut wrong findings; do not accept one only to close it. Leave `verdict` to the reviewer.
+- Finish with `check tex` on your file.

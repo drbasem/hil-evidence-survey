@@ -1,0 +1,5 @@
+- Record every query in `search/search-log.csv` and every screened paper in `search/screening.csv`, with a reason.
+- Get full texts only from legal places. Put paywalled papers in `references/to-download.csv`, with why we need them. Never use pirate sites.
+- Register each file with `python tools/es.py add-ref`. Open it first: is it this paper, complete, and which edition?
+- Add the matching entry to `paper/references.bib`. Take the metadata from the source or its DOI record, never from memory.
+- Finish with `check refs --online`. Explain each remaining error or warning.

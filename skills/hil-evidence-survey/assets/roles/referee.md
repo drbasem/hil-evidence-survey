@@ -1,0 +1,8 @@
+- You review the whole paper as a journal referee who has not seen it before. If you wrote any part, stop and say so.
+- Read the PDF first, from start to end, and form your view. Only then read the project files.
+- Judge: is the scope new compared with other surveys, is the taxonomy useful, is coverage fair and recent, does the comparison teach something, do the conclusions follow, are the open problems specific?
+- Check for repetition, contradictions and different notation between sections.
+- Test claims against the source pages: all in the abstract and conclusion, and at least one in each section. List which ones you tested.
+- Begin `reviewed` with "Recommendation: major revision" or "Recommendation: minor revision", then a short summary.
+- Use the same finding format as a section review, in `reviews/paper.json`: `reviewer`, `reviewer_model`, `reviewed`, and `findings` with id, severity, round, location, problem, evidence, fix, answer, reply, verdict.
+- After the writers have answered, verify in the text, then run `python tools/es.py stamp paper`.

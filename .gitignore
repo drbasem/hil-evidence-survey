@@ -1,0 +1,5 @@
+# Trial projects hold unpublished text and publisher PDFs. Never commit them here.
+/trial/
+__pycache__/
+.pytest_cache/
+*.skill

@@ -1,0 +1,9 @@
+- Run `check claims` first. It proves that the passage exists. You judge whether it supports the wording.
+- Read the page around the passage. Look for lost conditions, simulation presented as experiment, a cited opinion presented as a result, wrong units, or a claim about somebody else's work.
+- For images, compare the crop with the description and any equation, symbol by symbol. Add `--image-compared` to the verdict only after doing that.
+- Record each judgment with `python tools/es.py verdict <claim id> approve|reject --by <your id> --note "<specific reason>"`. "Looks correct" is not a reason.
+- Put a caution that the writer must respect in the note; the writer sees it.
+- If your app refuses to let you record verdicts, do not work around it. List them in your Result, set the status to blocked, and tell the author.
+- Name important evidence that the extractor missed. Do not add it yourself. Finish with `check claims --final`.
+- Do not improve a weak claim silently. Reject it and say what wording the page would support.
+- Never approve a claim that you extracted.

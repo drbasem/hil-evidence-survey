@@ -1,0 +1,6 @@
+% \ev{claim ids} links a citation to its proof in evidence/claims/.
+% It prints nothing, except in the review copy made by es.py build.
+\providecommand{\ev}[1]{}
+\ifdefined\ESshowtags
+  \renewcommand{\ev}[1]{\allowbreak{\fontsize{5}{6}\selectfont\ttfamily[\detokenize{#1}]}}
+\fi

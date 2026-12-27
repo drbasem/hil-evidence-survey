@@ -1,0 +1,182 @@
+{
+  "source": "Counted on 2026-12-27 from the survey project's own files and git history",
+  "stages": [
+    {
+      "name": "Setup",
+      "result": "Venue, limits, 5 agents,\n2 providers"
+    },
+    {
+      "name": "Scope",
+      "result": "Competing surveys,\none scope chosen from options"
+    },
+    {
+      "name": "Search",
+      "result": "38 logged operations,\n1,345 records"
+    },
+    {
+      "name": "Library",
+      "result": "89 sources saved\nand registered"
+    },
+    {
+      "name": "Evidence",
+      "result": "635 claims, each checked\nby a second provider"
+    },
+    {
+      "name": "Outline",
+      "result": "13 sections, a page budget\nand a reviewer for each"
+    },
+    {
+      "name": "Writing",
+      "result": "59 review findings,\nall resolved"
+    },
+    {
+      "name": "Whole-paper review",
+      "result": "7 referee findings,\n3 author decisions"
+    },
+    {
+      "name": "Final",
+      "result": "24 pages, 87 references,\nall checks pass"
+    }
+  ],
+  "selection": [
+    {
+      "step": "Unique records found",
+      "n": 1345
+    },
+    {
+      "step": "Left after title and abstract",
+      "n": 710
+    },
+    {
+      "step": "Journals and major IEEE conferences",
+      "n": 398
+    },
+    {
+      "step": "Scored with the selection rules",
+      "n": 366
+    },
+    {
+      "step": "Selected and read in full",
+      "n": 80
+    },
+    {
+      "step": "Kept after full reading",
+      "n": 74
+    }
+  ],
+  "claim_rounds": [
+    {
+      "round": "Round 1",
+      "approved": 177,
+      "rejected": 23
+    },
+    {
+      "round": "Round 2",
+      "approved": 214,
+      "rejected": 11
+    },
+    {
+      "round": "Round 3",
+      "approved": 226,
+      "rejected": 11
+    },
+    {
+      "round": "Later corrections and additions",
+      "approved": 18,
+      "rejected": 1
+    }
+  ],
+  "findings": [
+    {
+      "part": "Whole paper (referee)",
+      "major": 4,
+      "minor": 3
+    },
+    {
+      "part": "Introduction and abstract",
+      "major": 4,
+      "minor": 4
+    },
+    {
+      "part": "Background",
+      "major": 1,
+      "minor": 3
+    },
+    {
+      "part": "Method",
+      "major": 4,
+      "minor": 4
+    },
+    {
+      "part": "Body section 1",
+      "major": 2,
+      "minor": 1
+    },
+    {
+      "part": "Body section 2",
+      "major": 2,
+      "minor": 2
+    },
+    {
+      "part": "Body section 3",
+      "major": 3,
+      "minor": 1
+    },
+    {
+      "part": "Body section 4",
+      "major": 3,
+      "minor": 2
+    },
+    {
+      "part": "Body section 5",
+      "major": 2,
+      "minor": 3
+    },
+    {
+      "part": "Comparison section",
+      "major": 1,
+      "minor": 1
+    },
+    {
+      "part": "Audit results",
+      "major": 4,
+      "minor": 2
+    },
+    {
+      "part": "Case study",
+      "major": 1,
+      "minor": 2
+    },
+    {
+      "part": "Lessons and open problems",
+      "major": 3,
+      "minor": 2
+    },
+    {
+      "part": "Conclusion",
+      "major": 1,
+      "minor": 1
+    }
+  ],
+  "blind_title": "Blind check: no wrong statement in 48, all 12 planted errors caught",
+  "blind_sub": "Verdicts of four fresh agents that saw only the sentence and the PDF",
+  "blind_parts": [
+    "Supported",
+    "Minor imprecision",
+    "Wrong"
+  ],
+  "blind": [
+    {
+      "group": "Sentences as in the paper",
+      "right": 47,
+      "minor": 1,
+      "wrong": 0
+    },
+    {
+      "group": "Sentences with a planted error",
+      "right": 0,
+      "minor": 0,
+      "wrong": 12
+    }
+  ]
+}

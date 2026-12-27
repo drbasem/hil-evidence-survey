@@ -1,0 +1,18 @@
+{
+  "title": "",
+  "topic": "",
+  "authors": [],
+  "venue": "",
+  "venue_ai_policy": "",
+  "limits": {"pages": null, "references": null, "figures": null, "tables": null},
+  "style": {"kind": "", "detail": ""},
+  "code": [],
+  "storage": "",
+  "pdf_storage": "",
+  "github_repo": "",
+  "commits_allowed": false,
+  "providers_approved": {},
+  "agents": [],
+  "modes": {},
+  "sections": []
+}

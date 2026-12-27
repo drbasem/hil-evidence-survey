@@ -1,0 +1,6 @@
+- Data plots come from code in `code/` and from numbers in approved claims or our own calculation. Name the claim ids in a comment. Run the code and say so.
+- Use the language that the author chose. If both, compare the results of Python and MATLAB.
+- Draw diagrams with TikZ or as vector graphics, unless the author wants an external image model. In that case write the prompt to `prompts/<id>.md`: purpose, exact elements and labels, relations, size, colors, and what not to add.
+- Never copy a figure from a source.
+- Text must be readable at printed size, and colors distinct in grayscale. Look at the compiled page.
+- Record each figure in `figures.json`: id, kind (data or diagram), made_by (agent or external), file, script, prompt, tool, author_approved (false until the author says yes).
