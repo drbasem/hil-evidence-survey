@@ -63,6 +63,7 @@ Read for this page: the abstracts of [1] to [4], and the position statement [5].
 
 - **A command-line tool, `es.py`,** that runs the checks and builds the PDF and the Overleaf ZIP.
 - **Templates** for the project, the LaTeX paper and the messages between apps.
+- **A handoff system** that passes work between agents, apps and computers. It is part of this skill, not a separate one. See [below](#the-handoff-system).
 - **Role instructions** for the other members of the team. In a small team one agent can take several roles, but it never checks its own work.
 
 | Role | Job |
@@ -74,6 +75,18 @@ Read for this page: the abstracts of [1] to [4], and the position statement [5].
 | Reviewer | Compares each sentence with its passage, and raises numbered findings |
 | Referee | Reviews the whole paper, and has written none of it |
 | Figures | Draws figures and plots from real numbers |
+
+### The handoff system
+
+Agents in different apps cannot see each other's chats, so everything they need is in files in the project folder.
+
+| Part | What it does |
+|---|---|
+| `handoffs/<agent>.md` | One task for one agent: what to do, the only files it may edit, the approved evidence it needs, and what counts as finished. The agent writes its result in the same file |
+| Ready messages | `es.py message <agent>` prints the short text that you paste in the other app, and the text that brings the work back |
+| `HANDOFF.md` | The state of the whole project, so that a new chat or another computer can continue it |
+
+The tool refuses to give the same file to two agents at once. When work comes back, the coordinator checks that only the permitted files changed before relying on it.
 
 ## How it works
 
